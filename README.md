@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/wallpaper.svg?v=24681944" width="100%" alt="Sanskar Chandawar, a student coding on a hilltop under a starry twilight sky"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/wallpaper.svg?v=7102cf54" width="100%" alt="Sanskar Chandawar, a student coding on a hilltop under a starry twilight sky"/>
 
 <p align="center">
 I'm an enthusiastic developer who loves exploring new technologies, solving problems, and turning ideas into reality.
@@ -13,14 +13,14 @@ I believe in learning by building, improving through challenges, and creating te
 <img src="https://komarev.com/ghpvc/?username=Sanskar1724&label=Profile%20views&color=fb923c&style=for-the-badge" alt="Profile views"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/stats.svg?v=60697959" width="100%" alt="9 open-source pull requests (3 merged, 6 in review), 4 live demos, 11 public datasets benchmarked, 1 research paper"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/stats.svg?v=cfe57126" width="100%" alt="9 open-source pull requests (3 merged, 6 in review), 4 live demos, 11 public datasets benchmarked, 1 research paper"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-projects.svg?v=9f4b4395" width="100%" alt="Projects"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-projects.svg?v=78521d3e" width="100%" alt="Projects"/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-finsight.svg?v=d37eb4db" width="100%" alt="FinSight AI dashboard and grounded assistant"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-finsight.svg?v=cd6b21e8" width="100%" alt="FinSight AI dashboard and grounded assistant"/>
 <h3><a href="https://github.com/Sanskar1724/FinSight_AI">FinSight AI</a></h3>
 
 A personal finance workspace for India where the AI calculates first and writes second.
@@ -42,7 +42,32 @@ A personal finance workspace for India where the AI calculates first and writes 
 `React 19` `TypeScript` `FastAPI` `PostgreSQL` `PWA`
 </td>
 <td width="50%" valign="top">
-<a href="https://huggingface.co/spaces/EquilStable/MarginGraph"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-margingraph.svg?v=d17ae0ba" width="100%" alt="MarginGraph, live demo"/></a>
+<a href="https://github.com/Sanskar1724/PayTrust_AI"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-paytrust.svg?v=2a31d741" width="100%" alt="PayTrust AI, the permission layer for agentic commerce"/></a>
+<h3><a href="https://github.com/Sanskar1724/PayTrust_AI">PayTrust AI</a></h3>
+
+The permission layer for **agentic commerce**: before an AI agent spends someone's money, it answers `ALLOW`, `ASK_USER`, or `DENY`, with the evidence. Started at the Razorpay Buildathon, now built as a product.
+
+🛒 **Agentic commerce**, end to end
+- Agents ask first through an **MCP server** or the Python SDK
+- Spending rules act as the user's mandate: daily, weekly and monthly limits, merchant and category caps, allowed hours
+- `ASK_USER` emails the paying user a signed approval link that works for that one payment only
+- Tested end to end in **Razorpay test mode**: decision → order → paid, with webhooks marking `PAID`, `FAILED` or `REFUNDED`
+
+<details><summary>Security and the fraud model</summary>
+
+- Closed merchant-name spoofing and callback SSRF; every approval re-checks the mandate, so a revoked agent can't be approved
+- Advisory fraud model on IEEE-CIS: **ROC-AUC 0.842, recall 0.823** on a time-based split. Precision is 9%, which is why it advises and never decides alone
+
+</details>
+
+🏭 **Engineering:** deterministic policy engine with the LLM advisory-only, outbox jobs with retries, HMAC-verified idempotent webhooks, 220+ tests on SQLite and PostgreSQL in CI.
+
+`Python` `FastAPI` `React` `PostgreSQL` `MCP` `Razorpay`
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<a href="https://huggingface.co/spaces/EquilStable/MarginGraph"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-margingraph.svg?v=cbd7294d" width="100%" alt="MarginGraph, live demo"/></a>
 <h3><a href="https://github.com/Sanskar1724/MarginGraph">MarginGraph</a></h3>
 
 Recommends add-ons that customers will buy and that keep the retailer profitable.
@@ -64,24 +89,8 @@ Recommends add-ons that customers will buy and that keep the retailer profitable
 
 `Python` `LightGBM` `PuLP` `FastAPI` `Gradio`
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
-<a href="https://paytrustai.streamlit.app"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-paytrust.svg?v=72514bdb" width="100%" alt="PayTrust AI, live demo"/></a>
-<h3><a href="https://github.com/Sanskar1724/PayTrust_AI">PayTrust AI</a></h3>
-
-Decides whether an AI agent may make a payment: `ALLOW`, `ASK_USER`, or `DENY`. Built for the Razorpay Buildathon.
-
-🔬 **Research** on IEEE-CIS fraud data
-- Trained on **590k transactions** with a time-based split, never loaded whole
-- **ROC-AUC 0.842, recall 0.823**, with a threshold tool to trade precision for recall
-
-🏭 **Engineering:** deterministic policy gate, LLM kept advisory-only, HMAC-verified idempotent webhooks, 128 tests.
-
-`Python` `FastAPI` `scikit-learn` `Streamlit` `Razorpay`
-</td>
-<td width="50%" valign="top">
-<a href="https://campus-ops-chi.vercel.app"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-campusops.svg?v=2464705a" width="100%" alt="CampusOps, live demo"/></a>
+<a href="https://campus-ops-chi.vercel.app"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-campusops.svg?v=72405afb" width="100%" alt="CampusOps, live demo"/></a>
 <h3><a href="https://github.com/Sanskar1724/CampusOps">CampusOps</a></h3>
 
 An academic agent that reads college email, timetables, and documents, then answers on web, Telegram, and email.
@@ -97,7 +106,7 @@ An academic agent that reads college email, timetables, and documents, then answ
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-opensource.svg?v=c153eaf8" width="100%" alt="Open source"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-opensource.svg?v=e27d06c0" width="100%" alt="Open source"/>
 
 Code I've contributed to widely used AI and data projects, reviewed by their maintainers.
 
@@ -120,15 +129,15 @@ Code I've contributed to widely used AI and data projects, reviewed by their mai
 
 </details>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-stack.svg?v=71620a48" width="100%" alt="Skills"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-stack.svg?v=e37bdb6b" width="100%" alt="Skills"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/skills.svg?v=f90c0608" width="100%" alt="Skills: LLM evals, RAG, LLM APIs, PyTorch, LightGBM, PySpark, Databricks, Python, TypeScript, React, FastAPI, Docker and more"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/skills.svg?v=f1a32303" width="100%" alt="Skills: LLM evals, RAG, LLM APIs, PyTorch, LightGBM, PySpark, Databricks, Python, TypeScript, React, FastAPI, Docker and more"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-explore.svg?v=afb9bf55" width="100%" alt="Exploring next"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-explore.svg?v=3fab2940" width="100%" alt="Exploring next"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/explorations.svg?v=f6349058" width="100%" alt="Exploring next: agent orchestration, agentic systems, Apache Iceberg, agentic commerce"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/explorations.svg?v=c26ab00c" width="100%" alt="Exploring next: agent orchestration, agentic systems, Apache Iceberg, agentic commerce"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-activity.svg?v=8c3c245c" width="100%" alt="Activity"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-activity.svg?v=a43fcfc9" width="100%" alt="Activity"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg"/>

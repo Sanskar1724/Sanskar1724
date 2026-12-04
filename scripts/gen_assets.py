@@ -410,25 +410,25 @@ def card_paytrust() -> str:
         f'<text x="405" y="{172 + i * 46}" text-anchor="middle" font-family="{MONO}" font-size="13" font-weight="700" fill="{INK}">{label}</text>'
         f'<text x="496" y="{172 + i * 46}" font-family="{SANS}" font-size="12.5" fill="{MUTED}">{why}</text>'
         for i, (label, c, why) in enumerate([
-            ("ALLOW", GREEN, "low risk, within policy"),
-            ("ASK_USER", AMBER, "medium risk or approval gate"),
-            ("DENY", ROSE, "policy violation or high risk"),
+            ("ALLOW", GREEN, "within the user's mandate"),
+            ("ASK_USER", AMBER, "user confirms by email link"),
+            ("DENY", ROSE, "breaks a rule or high risk"),
         ])
     )
     body = (
         '<defs><linearGradient id="gauge" gradientUnits="userSpaceOnUse" x1="90" x2="250">'
         f'<stop offset="0" stop-color="{GREEN}"/><stop offset=".5" stop-color="{AMBER}"/><stop offset="1" stop-color="{ROSE}"/></linearGradient></defs>'
-        + window("paytrustai.streamlit.app", ROSE, "LIVE")
-        + title("PayTrust AI", "SHOULD THIS AGENT BE ALLOWED TO PAY?", ROSE)
+        + window("agent / checkout / authorize", ROSE)
+        + title("PayTrust AI", "PERMISSION LAYER FOR AGENTIC COMMERCE", ROSE)
         + f'<path d="M90 280A80 80 0 0 1 250 280" fill="none" stroke="{LINE}" stroke-width="14" stroke-linecap="round"/>'
         '<path d="M90 280A80 80 0 0 1 250 280" fill="none" stroke="url(#gauge)" stroke-width="8" stroke-linecap="round"/>'
         f'<line class="nd" x1="170" y1="280" x2="170" y2="214" stroke="{INK}" stroke-width="3" stroke-linecap="round"/>'
         f'<circle cx="170" cy="280" r="7" fill="{INK}"/>'
         f'<text x="170" y="178" text-anchor="middle" font-family="{MONO}" font-size="11" fill="{MUTED}">risk score 0-100</text>'
         + pills
-        + metrics(["IEEE-CIS 590k txns", "ROC-AUC 0.842", "128 tests"], ROSE)
+        + metrics(["MCP server + SDK", "Razorpay tested end to end", "220+ tests"], ROSE)
     )
-    return svg(720, 360, "PayTrust AI payment safety layer for AI agents", body, style)
+    return svg(720, 360, "PayTrust AI permission layer for agentic commerce", body, style)
 
 
 def card_margin() -> str:
