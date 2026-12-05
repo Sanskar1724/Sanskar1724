@@ -47,6 +47,9 @@ A personal finance workspace for India where the AI calculates first and writes 
 
 The permission layer for **agentic commerce**: before an AI agent spends someone's money, it answers `ALLOW`, `ASK_USER`, or `DENY`, with the evidence. Started at the Razorpay Buildathon, now built as a product.
 
+<a href="https://paytrust-rssd.onrender.com"><img src="https://raw.githubusercontent.com/Sanskar1724/PayTrust_AI/main/assets/screenshot-overview.png" width="100%" alt="PayTrust's live demo: every agent payment decision in the last 24 hours"/></a>
+<sub>▶ <a href="https://paytrust-rssd.onrender.com"><b>Live demo</b></a>: one click, read-only. Sample agents shop around the clock, and every decision comes from the real engines.</sub>
+
 🛒 **Agentic commerce**, end to end
 - Agents ask first through an **MCP server** or the Python SDK
 - Spending rules act as the user's mandate: daily, weekly and monthly limits, merchant and category caps, allowed hours
