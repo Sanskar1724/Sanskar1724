@@ -418,7 +418,7 @@ def card_paytrust() -> str:
     body = (
         '<defs><linearGradient id="gauge" gradientUnits="userSpaceOnUse" x1="90" x2="250">'
         f'<stop offset="0" stop-color="{GREEN}"/><stop offset=".5" stop-color="{AMBER}"/><stop offset="1" stop-color="{ROSE}"/></linearGradient></defs>'
-        + window("agent / checkout / authorize", ROSE)
+        + window("paytrust-rssd.onrender.com", ROSE, "LIVE")
         + title("PayTrust AI", "PERMISSION LAYER FOR AGENTIC COMMERCE", ROSE)
         + f'<path d="M90 280A80 80 0 0 1 250 280" fill="none" stroke="{LINE}" stroke-width="14" stroke-linecap="round"/>'
         '<path d="M90 280A80 80 0 0 1 250 280" fill="none" stroke="url(#gauge)" stroke-width="8" stroke-linecap="round"/>'

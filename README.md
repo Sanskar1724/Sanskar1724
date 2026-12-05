@@ -42,7 +42,7 @@ A personal finance workspace for India where the AI calculates first and writes 
 `React 19` `TypeScript` `FastAPI` `PostgreSQL` `PWA`
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/Sanskar1724/PayTrust_AI"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-paytrust.svg?v=2a31d741" width="100%" alt="PayTrust AI, the permission layer for agentic commerce"/></a>
+<a href="https://paytrust-rssd.onrender.com"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-paytrust.svg?v=913cc938" width="100%" alt="PayTrust AI, the permission layer for agentic commerce, live demo"/></a>
 <h3><a href="https://github.com/Sanskar1724/PayTrust_AI">PayTrust AI</a></h3>
 
 The permission layer for **agentic commerce**: before an AI agent spends someone's money, it answers `ALLOW`, `ASK_USER`, or `DENY`, with the evidence. Started at the Razorpay Buildathon, now built as a product.
