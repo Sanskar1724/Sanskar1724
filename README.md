@@ -45,16 +45,11 @@ A personal finance workspace for India where the AI calculates first and writes 
 <a href="https://paytrust-rssd.onrender.com"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-paytrust.svg?v=913cc938" width="100%" alt="PayTrust AI, the permission layer for agentic commerce, live demo"/></a>
 <h3><a href="https://github.com/Sanskar1724/PayTrust_AI">PayTrust AI</a></h3>
 
-The permission layer for **agentic commerce**: before an AI agent spends someone's money, it answers `ALLOW`, `ASK_USER`, or `DENY`, with the evidence. Started at the Razorpay Buildathon, now built as a product.
-
-<a href="https://paytrust-rssd.onrender.com"><img src="https://raw.githubusercontent.com/Sanskar1724/PayTrust_AI/main/assets/screenshot-overview.png" width="100%" alt="PayTrust's live demo: every agent payment decision in the last 24 hours"/></a>
-<sub>▶ <a href="https://paytrust-rssd.onrender.com"><b>Live demo</b></a>: one click, read-only. Sample agents shop around the clock, and every decision comes from the real engines.</sub>
+The permission layer for **agentic commerce**: before an AI agent pays, it answers `ALLOW`, `ASK_USER`, or `DENY`. ▶ [**Live demo**](https://paytrust-rssd.onrender.com)
 
 🛒 **Agentic commerce**, end to end
-- Agents ask first through an **MCP server** or the Python SDK
-- Spending rules act as the user's mandate: daily, weekly and monthly limits, merchant and category caps, allowed hours
-- `ASK_USER` emails the paying user a signed approval link that works for that one payment only
-- Tested end to end in **Razorpay test mode**: decision → order → paid, with webhooks marking `PAID`, `FAILED` or `REFUNDED`
+- Agents ask first through an **MCP server** or the Python SDK; spending rules act as the user's mandate
+- Tested end to end in **Razorpay test mode**: decision → order → paid, with verified webhooks
 
 <details><summary>Security and the fraud model</summary>
 
@@ -63,7 +58,7 @@ The permission layer for **agentic commerce**: before an AI agent spends someone
 
 </details>
 
-🏭 **Engineering:** deterministic policy engine with the LLM advisory-only, outbox jobs with retries, HMAC-verified idempotent webhooks, 220+ tests on SQLite and PostgreSQL in CI.
+🏭 **Engineering:** deterministic policy engine with the LLM advisory-only, outbox jobs with retries, HMAC-verified idempotent webhooks, 240+ tests in CI.
 
 `Python` `FastAPI` `React` `PostgreSQL` `MCP` `Razorpay`
 </td>
