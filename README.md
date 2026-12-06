@@ -1,4 +1,4 @@
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/wallpaper.svg?v=7102cf54" width="100%" alt="Sanskar Chandawar, a student coding on a hilltop under a starry twilight sky"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/wallpaper.svg?v=24681944" width="100%" alt="Sanskar Chandawar, a student coding on a hilltop under a starry twilight sky"/>
 
 <p align="center">
 I'm an enthusiastic developer who loves exploring new technologies, solving problems, and turning ideas into reality.
@@ -13,14 +13,14 @@ I believe in learning by building, improving through challenges, and creating te
 <img src="https://komarev.com/ghpvc/?username=Sanskar1724&label=Profile%20views&color=fb923c&style=for-the-badge" alt="Profile views"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/stats.svg?v=cfe57126" width="100%" alt="9 open-source pull requests (3 merged, 6 in review), 4 live demos, 11 public datasets benchmarked, 1 research paper"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/stats.svg?v=2411b969" width="100%" alt="9 open-source pull requests (4 merged, 5 in review), 4 live demos, 11 public datasets benchmarked, 1 research paper"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-projects.svg?v=78521d3e" width="100%" alt="Projects"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-projects.svg?v=9f4b4395" width="100%" alt="Projects"/>
 
 <table>
 <tr>
 <td width="50%" valign="top">
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-finsight.svg?v=cd6b21e8" width="100%" alt="FinSight AI dashboard and grounded assistant"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-finsight.svg?v=d37eb4db" width="100%" alt="FinSight AI dashboard and grounded assistant"/>
 <h3><a href="https://github.com/Sanskar1724/FinSight_AI">FinSight AI</a></h3>
 
 A personal finance workspace for India where the AI calculates first and writes second.
@@ -42,7 +42,7 @@ A personal finance workspace for India where the AI calculates first and writes 
 `React 19` `TypeScript` `FastAPI` `PostgreSQL` `PWA`
 </td>
 <td width="50%" valign="top">
-<a href="https://paytrust-rssd.onrender.com"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-paytrust.svg?v=913cc938" width="100%" alt="PayTrust AI, the permission layer for agentic commerce, live demo"/></a>
+<a href="https://paytrust-rssd.onrender.com"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-paytrust.svg?v=85b049a9" width="100%" alt="PayTrust AI, the permission layer for agentic commerce, live demo"/></a>
 <h3><a href="https://github.com/Sanskar1724/PayTrust_AI">PayTrust AI</a></h3>
 
 The permission layer for **agentic commerce**: before an AI agent pays, it answers `ALLOW`, `ASK_USER`, or `DENY`. ▶ [**Live demo**](https://paytrust-rssd.onrender.com)
@@ -65,7 +65,7 @@ The permission layer for **agentic commerce**: before an AI agent pays, it answe
 </tr>
 <tr>
 <td width="50%" valign="top">
-<a href="https://huggingface.co/spaces/EquilStable/MarginGraph"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-margingraph.svg?v=cbd7294d" width="100%" alt="MarginGraph, live demo"/></a>
+<a href="https://huggingface.co/spaces/EquilStable/MarginGraph"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-margingraph.svg?v=d17ae0ba" width="100%" alt="MarginGraph, live demo"/></a>
 <h3><a href="https://github.com/Sanskar1724/MarginGraph">MarginGraph</a></h3>
 
 Recommends add-ons that customers will buy and that keep the retailer profitable.
@@ -88,7 +88,7 @@ Recommends add-ons that customers will buy and that keep the retailer profitable
 `Python` `LightGBM` `PuLP` `FastAPI` `Gradio`
 </td>
 <td width="50%" valign="top">
-<a href="https://campus-ops-chi.vercel.app"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-campusops.svg?v=72405afb" width="100%" alt="CampusOps, live demo"/></a>
+<a href="https://campus-ops-chi.vercel.app"><img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/social/card-campusops.svg?v=2464705a" width="100%" alt="CampusOps, live demo"/></a>
 <h3><a href="https://github.com/Sanskar1724/CampusOps">CampusOps</a></h3>
 
 An academic agent that reads college email, timetables, and documents, then answers on web, Telegram, and email.
@@ -104,22 +104,22 @@ An academic agent that reads college email, timetables, and documents, then answ
 </tr>
 </table>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-opensource.svg?v=e27d06c0" width="100%" alt="Open source"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-opensource.svg?v=c153eaf8" width="100%" alt="Open source"/>
 
 Code I've contributed to widely used AI and data projects, reviewed by their maintainers.
 
 | Project | What I built | Status |
 |---|---|---|
+| **[LightRAG](https://github.com/HKUDS/LightRAG)**<br><sub>Graph-based RAG framework · 40.8k ★</sub> | Made documents built from your own chunks self-describing: the stored document now keeps the exact chunk set and the settings to split it back, chunks can only be added to documents created this way (not to uploaded files), and a rolled-back edit leaves no trace. Implements the maintainer's design in #3873, with 11 new or extended tests. | ✅ **Merged**<br>[#4843](https://github.com/HKUDS/LightRAG/pull/4843) |
 | **[Docling](https://github.com/docling-project/docling)**<br><sub>Document conversion for AI · 70.9k ★</sub> | Made Excel Accounting and non-dollar currency formats (€, £, ₹ and locale tags) render the way Excel shows them instead of as raw numbers, and patched a missing separator in openpyxl's built-in Accounting format. | ✅ **Merged**<br>[#5534](https://github.com/docling-project/docling/pull/5534) |
 | **[LightRAG](https://github.com/HKUDS/LightRAG)**<br><sub>Graph-based RAG framework · 40.8k ★</sub> | Fixed table chunking for RAG: when a large HTML table is split at row boundaries, merged (`rowspan`) cells are now carried into every chunk, so later rows keep their columns. Hardened against malformed and hostile HTML over four review rounds with the maintainer. | ✅ **Merged**<br>[#4610](https://github.com/HKUDS/LightRAG/pull/4610) |
 | **[Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)**<br><sub>UK AI Security Institute's LLM evaluation framework</sub> | Made the log-analysis dataframes (`samples_df`, `messages_df`, `events_df`) ready for pandas 3 and 4 by removing a deprecated in-place call, with a regression test for serial and parallel runs. | ✅ **Merged**<br>[#6383](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6383) |
 
 <details>
-<summary><b>🔍 In review: 6 pull requests</b> (click to expand)</summary>
+<summary><b>🔍 In review: 5 pull requests</b> (click to expand)</summary>
 
 | Project | What I built | Status |
 |---|---|---|
-| **[LightRAG](https://github.com/HKUDS/LightRAG)**<br><sub>Graph-based RAG framework · 40.8k ★</sub> | Made documents built from your own chunks self-describing: the stored document now keeps the exact chunk set and the settings to split it back, chunks can only be added to documents created this way (not to uploaded files), and a rolled-back edit leaves no trace. Implements the maintainer's design in #3873, with 11 new or extended tests. | 🔍 In review<br>[#4843](https://github.com/HKUDS/LightRAG/pull/4843) |
 | **[NeuralForecast](https://github.com/Nixtla/neuralforecast)**<br><sub>Nixtla deep-learning forecasting · 4.3k ★</sub> | Made in-sample forecasting about 6x faster (500 series: 3.33 s → 0.56 s) by predicting series of the same length in one batch instead of one at a time, with identical outputs and a regression test. | 🔍 In review<br>[#1794](https://github.com/Nixtla/neuralforecast/pull/1794) |
 | **[🤗 Transformers](https://github.com/huggingface/transformers)**<br><sub>Hugging Face · 169k ★</sub> | Ported **FlexGlue**, a new image keypoint-matching model: config, model, two image processors, weight conversion, docs and 184 tests (~3.5k lines). It matches the original model to within 0.00012 px. | 🔍 In review<br>[#50777](https://github.com/huggingface/transformers/pull/50777) |
 | **[LlamaFactory](https://github.com/hiyouga/LlamaFactory)**<br><sub>LLM fine-tuning framework · 76k ★</sub> | Added live training telemetry to the new v1 trainer: elapsed and remaining time, seconds per step and tokens per second in every log entry, plus a saved end-of-run summary, so runs and hardware setups can be compared automatically. Unit and end-to-end tests included. | 🔍 In review<br>[#11001](https://github.com/hiyouga/LlamaFactory/pull/11001) |
@@ -127,15 +127,15 @@ Code I've contributed to widely used AI and data projects, reviewed by their mai
 
 </details>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-stack.svg?v=e37bdb6b" width="100%" alt="Skills"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-stack.svg?v=71620a48" width="100%" alt="Skills"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/skills.svg?v=f1a32303" width="100%" alt="Skills: LLM evals, RAG, LLM APIs, PyTorch, LightGBM, PySpark, Databricks, Python, TypeScript, React, FastAPI, Docker and more"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/skills.svg?v=f90c0608" width="100%" alt="Skills: LLM evals, RAG, LLM APIs, PyTorch, LightGBM, PySpark, Databricks, Python, TypeScript, React, FastAPI, Docker and more"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-explore.svg?v=3fab2940" width="100%" alt="Exploring next"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-explore.svg?v=afb9bf55" width="100%" alt="Exploring next"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/explorations.svg?v=c26ab00c" width="100%" alt="Exploring next: agent orchestration, agentic systems, Apache Iceberg, agentic commerce"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/explorations.svg?v=f6349058" width="100%" alt="Exploring next: agent orchestration, agentic systems, Apache Iceberg, agentic commerce"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-activity.svg?v=a43fcfc9" width="100%" alt="Activity"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-activity.svg?v=8c3c245c" width="100%" alt="Activity"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg"/>
