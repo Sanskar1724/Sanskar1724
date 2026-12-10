@@ -13,7 +13,7 @@ I believe in learning by building, improving through challenges, and creating te
 <img src="https://komarev.com/ghpvc/?username=Sanskar1724&label=Profile%20views&color=fb923c&style=for-the-badge" alt="Profile views"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/stats.svg?v=2411b969" width="100%" alt="9 open-source pull requests (4 merged, 5 in review), 4 live demos, 11 public datasets benchmarked, 1 research paper"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/stats.svg?v=2e9c2e73" width="100%" alt="9 open-source pull requests (5 merged, 4 in review), 4 live demos, 11 public datasets benchmarked, 1 research paper"/>
 
 <img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-projects.svg?v=9f4b4395" width="100%" alt="Projects"/>
 
@@ -110,17 +110,17 @@ Code I've contributed to widely used AI and data projects, reviewed by their mai
 
 | Project | What I built | Status |
 |---|---|---|
+| **[NeuralForecast](https://github.com/Nixtla/neuralforecast)**<br><sub>Nixtla deep-learning forecasting · 4.3k ★</sub> | Made in-sample forecasting about 6x faster (500 series: 3.33 s → 0.56 s) by predicting series of the same length in one batch instead of one at a time, with identical outputs and a regression test. | ✅ **Merged**<br>[#1794](https://github.com/Nixtla/neuralforecast/pull/1794) |
 | **[LightRAG](https://github.com/HKUDS/LightRAG)**<br><sub>Graph-based RAG framework · 40.8k ★</sub> | Made documents built from your own chunks self-describing: the stored document now keeps the exact chunk set and the settings to split it back, chunks can only be added to documents created this way (not to uploaded files), and a rolled-back edit leaves no trace. Implements the maintainer's design in #3873, with 11 new or extended tests. | ✅ **Merged**<br>[#4843](https://github.com/HKUDS/LightRAG/pull/4843) |
 | **[Docling](https://github.com/docling-project/docling)**<br><sub>Document conversion for AI · 70.9k ★</sub> | Made Excel Accounting and non-dollar currency formats (€, £, ₹ and locale tags) render the way Excel shows them instead of as raw numbers, and patched a missing separator in openpyxl's built-in Accounting format. | ✅ **Merged**<br>[#5534](https://github.com/docling-project/docling/pull/5534) |
 | **[LightRAG](https://github.com/HKUDS/LightRAG)**<br><sub>Graph-based RAG framework · 40.8k ★</sub> | Fixed table chunking for RAG: when a large HTML table is split at row boundaries, merged (`rowspan`) cells are now carried into every chunk, so later rows keep their columns. Hardened against malformed and hostile HTML over four review rounds with the maintainer. | ✅ **Merged**<br>[#4610](https://github.com/HKUDS/LightRAG/pull/4610) |
 | **[Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)**<br><sub>UK AI Security Institute's LLM evaluation framework</sub> | Made the log-analysis dataframes (`samples_df`, `messages_df`, `events_df`) ready for pandas 3 and 4 by removing a deprecated in-place call, with a regression test for serial and parallel runs. | ✅ **Merged**<br>[#6383](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6383) |
 
 <details>
-<summary><b>🔍 In review: 5 pull requests</b> (click to expand)</summary>
+<summary><b>🔍 In review: 4 pull requests</b> (click to expand)</summary>
 
 | Project | What I built | Status |
 |---|---|---|
-| **[NeuralForecast](https://github.com/Nixtla/neuralforecast)**<br><sub>Nixtla deep-learning forecasting · 4.3k ★</sub> | Made in-sample forecasting about 6x faster (500 series: 3.33 s → 0.56 s) by predicting series of the same length in one batch instead of one at a time, with identical outputs and a regression test. | 🔍 In review<br>[#1794](https://github.com/Nixtla/neuralforecast/pull/1794) |
 | **[🤗 Transformers](https://github.com/huggingface/transformers)**<br><sub>Hugging Face · 169k ★</sub> | Ported **FlexGlue**, a new image keypoint-matching model: config, model, two image processors, weight conversion, docs and 184 tests (~3.5k lines). It matches the original model to within 0.00012 px. | 🔍 In review<br>[#50777](https://github.com/huggingface/transformers/pull/50777) |
 | **[LlamaFactory](https://github.com/hiyouga/LlamaFactory)**<br><sub>LLM fine-tuning framework · 76k ★</sub> | Added live training telemetry to the new v1 trainer: elapsed and remaining time, seconds per step and tokens per second in every log entry, plus a saved end-of-run summary, so runs and hardware setups can be compared automatically. Unit and end-to-end tests included. | 🔍 In review<br>[#11001](https://github.com/hiyouga/LlamaFactory/pull/11001) |
 | **[Daft](https://github.com/Eventual-Inc/Daft)**<br><sub>Distributed DataFrame engine · 5.8k ★</sub> | Added an Arrow-native **ADBC** backend to `read_sql` and `write_sql` for PostgreSQL and SQLite, tested on the local and Ray runners. | 🔍 In review<br>[#7710](https://github.com/Eventual-Inc/Daft/pull/7710), [#7711](https://github.com/Eventual-Inc/Daft/pull/7711) |
