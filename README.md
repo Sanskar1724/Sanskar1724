@@ -108,7 +108,7 @@ An academic agent that reads college email, timetables, and documents, then answ
 
 Code I've contributed to widely used AI and data projects, reviewed by their maintainers.
 
-🏛️ Member of the **[ETH Zurich Computer Vision and Geometry Lab](https://huggingface.co/ETH-CVG)** organization on Hugging Face, invited by the FlexGlue authors.
+🏛️ Member of the **[ETH Zurich Computer Vision and Geometry Lab](https://huggingface.co/ETH-CVG)** organization on Hugging Face. The FlexGlue authors invited me after my Transformers port.
 
 | Project | What I built | Status |
 |---|---|---|
