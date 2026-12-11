@@ -108,8 +108,6 @@ An academic agent that reads college email, timetables, and documents, then answ
 
 Code I've contributed to widely used AI and data projects, reviewed by their maintainers.
 
-🏛️ Member of the **[ETH Zurich Computer Vision and Geometry Lab](https://huggingface.co/ETH-CVG)** organization on Hugging Face. The FlexGlue authors invited me after my Transformers port.
-
 | Project | What I built | Status |
 |---|---|---|
 | **[NeuralForecast](https://github.com/Nixtla/neuralforecast)**<br><sub>Nixtla deep-learning forecasting · 4.3k ★</sub> | Made in-sample forecasting about 6x faster (500 series: 3.33 s → 0.56 s) by predicting series of the same length in one batch instead of one at a time, with identical outputs and a regression test. | ✅ **Merged**<br>[#1794](https://github.com/Nixtla/neuralforecast/pull/1794) |
@@ -129,15 +127,19 @@ Code I've contributed to widely used AI and data projects, reviewed by their mai
 
 </details>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-stack.svg?v=71620a48" width="100%" alt="Skills"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-recognition.svg?v=d18ad0e2" width="100%" alt="Recognition"/>
+
+🏛️ **Member of the [ETH Zurich Computer Vision and Geometry Lab](https://huggingface.co/ETH-CVG) organization on Hugging Face.** The FlexGlue authors invited me after my Transformers port.
+
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-stack.svg?v=31bd3636" width="100%" alt="Skills"/>
 
 <img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/skills.svg?v=f90c0608" width="100%" alt="Skills: LLM evals, RAG, LLM APIs, PyTorch, LightGBM, PySpark, Databricks, Python, TypeScript, React, FastAPI, Docker and more"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-explore.svg?v=afb9bf55" width="100%" alt="Exploring next"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-explore.svg?v=643ca70f" width="100%" alt="Exploring next"/>
 
 <img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/explorations.svg?v=f6349058" width="100%" alt="Exploring next: agent orchestration, agentic systems, Apache Iceberg, agentic commerce"/>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-activity.svg?v=8c3c245c" width="100%" alt="Activity"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-activity.svg?v=9f6ff0e5" width="100%" alt="Activity"/>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/profile-night-rainbow.svg"/>
