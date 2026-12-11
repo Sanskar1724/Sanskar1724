@@ -131,6 +131,8 @@ Code I've contributed to widely used AI and data projects, reviewed by their mai
 
 🏛️ **Member of the [ETH Zurich Computer Vision and Geometry Lab](https://huggingface.co/ETH-CVG) organization on Hugging Face.** The FlexGlue authors invited me after my Transformers port.
 
+🤝 **Built a LightRAG fix together with maintainer [danielaskdd](https://github.com/danielaskdd)**, who added commits to my PR before merging it ([#4610](https://github.com/HKUDS/LightRAG/pull/4610)).
+
 <img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-stack.svg?v=31bd3636" width="100%" alt="Skills"/>
 
 <img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/skills.svg?v=f90c0608" width="100%" alt="Skills: LLM evals, RAG, LLM APIs, PyTorch, LightGBM, PySpark, Databricks, Python, TypeScript, React, FastAPI, Docker and more"/>
