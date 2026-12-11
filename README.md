@@ -108,6 +108,8 @@ An academic agent that reads college email, timetables, and documents, then answ
 
 Code I've contributed to widely used AI and data projects, reviewed by their maintainers.
 
+🏛️ **Member of the [ETH Zurich Computer Vision and Geometry Lab](https://huggingface.co/ETH-CVG) organization on Hugging Face.** The FlexGlue authors invited me after my Transformers port, and I wrote the [model card](https://huggingface.co/ETH-CVG/flexglue/discussions/1) for the official [ETH-CVG/flexglue](https://huggingface.co/ETH-CVG/flexglue) checkpoint (in review).
+
 | Project | What I built | Status |
 |---|---|---|
 | **[NeuralForecast](https://github.com/Nixtla/neuralforecast)**<br><sub>Nixtla deep-learning forecasting · 4.3k ★</sub> | Made in-sample forecasting about 6x faster (500 series: 3.33 s → 0.56 s) by predicting series of the same length in one batch instead of one at a time, with identical outputs and a regression test. | ✅ **Merged**<br>[#1794](https://github.com/Nixtla/neuralforecast/pull/1794) |
