@@ -8,6 +8,7 @@ I believe in learning by building, improving through challenges, and creating te
 
 <p align="center">
 <a href="https://www.linkedin.com/in/sanskar-chandawar"><img src="https://img.shields.io/badge/LinkedIn-connect-38bdf8?style=for-the-badge&logo=linkedin&logoColor=white&labelColor=08111f" alt="LinkedIn"/></a>
+<a href="https://x.com/Sankiyy17"><img src="https://img.shields.io/badge/X-follow-e2e8f0?style=for-the-badge&logo=x&logoColor=white&labelColor=08111f" alt="X (Twitter)"/></a>
 <a href="https://forgeaistudio.vercel.app"><img src="https://img.shields.io/badge/Forge_AI_Studio-visit-a78bfa?style=for-the-badge&labelColor=08111f" alt="Forge AI Studio"/></a>
 <a href="mailto:sanskarchandawar3@gmail.com"><img src="https://img.shields.io/badge/Email-say_hi-34d399?style=for-the-badge&logo=gmail&logoColor=white&labelColor=08111f" alt="Email"/></a>
 <img src="https://komarev.com/ghpvc/?username=Sanskar1724&label=Profile%20views&color=fb923c&style=for-the-badge" alt="Profile views"/>
