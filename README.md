@@ -14,7 +14,7 @@ I believe in learning by building, improving through challenges, and creating te
 <img src="https://komarev.com/ghpvc/?username=Sanskar1724&label=Profile%20views&color=fb923c&style=for-the-badge" alt="Profile views"/>
 </p>
 
-<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/stats.svg?v=2e9c2e73" width="100%" alt="9 open-source pull requests (5 merged, 4 in review), 4 live demos, 11 public datasets benchmarked, 1 research paper"/>
+<img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/stats.svg?v=f801d4f5" width="100%" alt="11 open-source pull requests (5 merged, 6 in review), 4 live demos, 11 public datasets benchmarked, 1 research paper"/>
 
 <img src="https://raw.githubusercontent.com/Sanskar1724/Sanskar1724/main/assets/h-projects.svg?v=9f4b4395" width="100%" alt="Projects"/>
 
@@ -118,11 +118,12 @@ Code I've contributed to widely used AI and data projects, reviewed by their mai
 | <img src="https://github.com/UKGovernmentBEIS.png?size=128" width="64" height="64" alt="UKGovernmentBEIS"/> | **[Inspect AI](https://github.com/UKGovernmentBEIS/inspect_ai)**<br><sub>UK AI Security Institute's LLM evaluation framework</sub> | Made the log dataframes (`samples_df`, `messages_df`, `events_df`) **pandas 3/4 ready** by removing a deprecated in-place call. Regression test included. | ✅ **Merged**<br>[#6383](https://github.com/UKGovernmentBEIS/inspect_ai/pull/6383) |
 
 <details>
-<summary><b>🔍 In review: 4 pull requests</b> (click to expand)</summary>
+<summary><b>🔍 In review: 6 pull requests</b> (click to expand)</summary>
 
 | | Project | What I built | Status |
 |:---:|---|---|---|
 | <img src="https://github.com/huggingface.png?size=128" width="64" height="64" alt="huggingface"/> | **[🤗 Transformers](https://github.com/huggingface/transformers)**<br><sub>Hugging Face · 169k ★</sub> | Ported **FlexGlue** keypoint matching: model, config, 2 image processors, weight conversion, docs, 184 tests (~3.5k lines). Matches the original within 0.00012 px. | 🔍 In review<br>[#50777](https://github.com/huggingface/transformers/pull/50777) |
+| <img src="https://github.com/huggingface.png?size=128" width="64" height="64" alt="huggingface"/> | **[🤗 Sentence Transformers](https://github.com/huggingface/sentence-transformers)**<br><sub>Embeddings, retrieval and reranking · 19.3k ★</sub> | Fixed **two training bugs** in `fit()`: small datasets could train with a learning rate of 0, and `CrossEncoder.fit()` could save a worse model than its best one. Both come with regression tests. | 🔍 In review<br>[#4780](https://github.com/huggingface/sentence-transformers/pull/4780), [#4781](https://github.com/huggingface/sentence-transformers/pull/4781) |
 | <img src="https://github.com/hiyouga.png?size=128" width="64" height="64" alt="hiyouga"/> | **[LlamaFactory](https://github.com/hiyouga/LlamaFactory)**<br><sub>LLM fine-tuning framework · 76k ★</sub> | Added **live training telemetry** to the v1 trainer: ETA, sec/step and tokens/sec in every log, plus a saved run summary to compare setups. Unit + e2e tests. | 🔍 In review<br>[#11001](https://github.com/hiyouga/LlamaFactory/pull/11001) |
 | <img src="https://github.com/Eventual-Inc.png?size=128" width="64" height="64" alt="Eventual-Inc"/> | **[Daft](https://github.com/Eventual-Inc/Daft)**<br><sub>Distributed DataFrame engine · 5.8k ★</sub> | Added an Arrow-native **ADBC** backend to `read_sql` / `write_sql` for PostgreSQL and SQLite, tested on local and Ray runners. | 🔍 In review<br>[#7710](https://github.com/Eventual-Inc/Daft/pull/7710), [#7711](https://github.com/Eventual-Inc/Daft/pull/7711) |
 
